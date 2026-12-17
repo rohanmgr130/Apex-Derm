@@ -1,0 +1,19 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/cart/page": "/cart",
+  "/categories/page": "/categories",
+  "/checkout/page": "/checkout",
+  "/contact/page": "/contact",
+  "/faq/page": "/faq",
+  "/order-confirmation/page": "/order-confirmation",
+  "/page": "/",
+  "/privacy/page": "/privacy",
+  "/products/[slug]/page": "/products/[slug]",
+  "/robots.txt/route": "/robots.txt",
+  "/shipping-returns/page": "/shipping-returns",
+  "/shop/page": "/shop",
+  "/sitemap.xml/route": "/sitemap.xml",
+  "/terms/page": "/terms"
+}

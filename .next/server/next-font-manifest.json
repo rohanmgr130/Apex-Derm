@@ -1,0 +1,63 @@
+{
+  "app": {
+    "[project]/src/app/_not-found/page": [
+      "static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2",
+      "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2"
+    ],
+    "[project]/src/app/about/page": [
+      "static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2",
+      "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2"
+    ],
+    "[project]/src/app/cart/page": [
+      "static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2",
+      "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2"
+    ],
+    "[project]/src/app/categories/page": [
+      "static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2",
+      "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2"
+    ],
+    "[project]/src/app/checkout/page": [
+      "static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2",
+      "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2"
+    ],
+    "[project]/src/app/contact/page": [
+      "static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2",
+      "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2"
+    ],
+    "[project]/src/app/faq/page": [
+      "static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2",
+      "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2"
+    ],
+    "[project]/src/app/order-confirmation/page": [
+      "static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2",
+      "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2"
+    ],
+    "[project]/src/app/page": [
+      "static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2",
+      "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2"
+    ],
+    "[project]/src/app/privacy/page": [
+      "static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2",
+      "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2"
+    ],
+    "[project]/src/app/products/[slug]/page": [
+      "static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2",
+      "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2"
+    ],
+    "[project]/src/app/shipping-returns/page": [
+      "static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2",
+      "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2"
+    ],
+    "[project]/src/app/shop/page": [
+      "static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2",
+      "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2"
+    ],
+    "[project]/src/app/terms/page": [
+      "static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2",
+      "static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}

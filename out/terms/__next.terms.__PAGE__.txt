@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/1s9gj-ll4ujr7.js"
+3:I[25194,["$2"],"CartProvider"]
+4:I[46336,["$2"],"Header"]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+7:I[22016,["$2"],""]
+8:I[46336,["$2"],"Footer"]
+f:I[97367,["$2"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$2"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$2"],"$15"]
+:HL["/_next/static/chunks/03owr1x_a0e0p.css","style"]
+a:X
+d:X
+d:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"page-shell legal-page","children":[["$","section",null,{"className":"page-intro","children":[["$","span",null,{"className":"eyebrow","children":"Apex Derm / Information"}],["$","h1",null,{"children":["Terms & ",["$","em",null,{"children":"conditions."}]]}],["$","p",null,{"children":"Draft placeholder — complete and review this page before accepting orders."}]]}],["$","article",null,{"className":"legal-copy","children":[["$","p",null,{"children":"This website is a static storefront demonstration. Products, prices, brands, availability, and other catalog information are fictional sample data and are not an offer for sale."}],["$","h2",null,{"children":"Orders and payments"}],["$","p",null,{"children":"No online order is stored and no payment is processed by this demo. A future order process must clearly state when an order is accepted and which payment methods are supported."}],["$","h2",null,{"children":"Before launch"}],["$","p",null,{"children":"Replace this draft with accurate terms covering product listings, pricing, orders, payment, cancellations, liability, and applicable law. Obtain appropriate legal review."}]]}]]}],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$a"}}]]
+b:[["children",{"s":"terms","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/03owr1x_a0e0p.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/1s9gj-ll4ujr7.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"className":"cZXaPq_variable mH-ooq_variable","children":["$","$L3",null,{"children":[["$","$L4",null,{}],["$","main",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","div",null,{"className":"page-shell not-found-page","children":[["$","span",null,{"className":"not-found-number","children":"404"}],["$","span",null,{"className":"eyebrow","children":"A little off the path"}],["$","h1",null,{"children":["This page isn’t ",["$","em",null,{"children":"here."}]]}],["$","p",null,{"children":"The page may have moved, or it may not be part of the sample storefront."}],["$","$L7",null,{"href":"/","className":"button button-primary","children":[["$","svg",null,{"xmlns":"http://www.w3.org/2000/svg","width":16,"height":16,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-left","children":[["$","path","1l729n",{"d":"m12 19-7-7 7-7"}],["$","path","x3x0zl",{"d":"M19 12H5"}],"$undefined"]}]," Back to the homepage"]}]]}],[]]}]}],["$","$L8",null,{}]]}]}]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Terms and conditions | Apex Derm"}],["$","meta","1",{"name":"description","content":"A thoughtful place to explore skincare and dermatology-focused products."}],["$","meta","2",{"property":"og:title","content":"Apex Derm | Thoughtful Skincare"}],["$","meta","3",{"property":"og:description","content":"A thoughtful place to explore skincare and dermatology-focused products."}],["$","meta","4",{"property":"og:site_name","content":"Apex Derm"}],["$","meta","5",{"property":"og:locale","content":"en_NP"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","8",{"name":"twitter:title","content":"Apex Derm | Thoughtful Skincare"}],["$","meta","9",{"name":"twitter:description","content":"A thoughtful place to explore skincare and dermatology-focused products."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$a"}},"a":"$@18","u":"$@19","b":"Z2misUWunaIIZdILxPa6C"}
+11:null
+a:300
+19:true
+a:C
+18:0
+c:"$undefined"
+9:"$undefined"
+17:"$undefined"
+12:"$undefined"
